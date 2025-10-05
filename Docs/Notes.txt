@@ -1,0 +1,5 @@
+What is machine learning
+Machine learning is defined as the science of getting computers to learn from data and improve their performance on a specific task without being explicitly programmed. It involves algorithms that analyze and interpret patterns in data, allowing systems to make predictions or decisions based on new input. 
+
+In essence, machine learning enables computers to adapt and enhance their capabilities through experience.
+
